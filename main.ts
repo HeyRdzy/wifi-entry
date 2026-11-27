@@ -34,6 +34,13 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 //     out, not the false-connected state, so it is less true.
 //   - "needy" (always needs a restart) is true-ish but generic — it
 //     could describe any appliance.
+//   - "breadcrumbing" (doles out just enough signal to keep you
+//     hooked, then drops you) is the strongest new challenger from the
+//     same dating-slang lane, but it loses on criterion 1: it names the
+//     tease, not the lie. A router that breadcrumbs you still admits
+//     the signal comes and goes; only "gaslighting" captures the
+//     "Connected" screen insisting nothing is wrong. It also reads
+//     slower at 13 characters, which costs it on criterion 5.
 //   - "slow", "buffering", "laggy", "dead" are the words everyone
 //     reaches for. They score 1 on freshness and 1-2 on funny, which
 //     is why they lose to any fresh angle even though they are true.
@@ -51,6 +58,7 @@ const CANDIDATES: Array<{ word: string; scores: Scores }> = [
   { word: "buffering", scores: [5, 2, 5, 1, 5] },
   { word: "laggy", scores: [5, 2, 4, 1, 5] },
   { word: "dead", scores: [4, 2, 3, 1, 5] },
+  { word: "breadcrumbing", scores: [4, 4, 4, 4, 3] },
 ];
 
 function compareScores(a: Scores, b: Scores): number {

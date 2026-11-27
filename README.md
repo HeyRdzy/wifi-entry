@@ -18,7 +18,7 @@ One word describing my Wi-Fi:
 4. **Fresh angle.** It avoids the words everyone reaches for — slow, buffering, laggy, dead, weak, spotty, flaky. Dating slang applied to Wi-Fi is the fresh lane, and gaslighting is a level deeper than the obvious first pick, ghosting: ghosting only means "it disappears", while gaslighting names the specific lie no cliché captures.
 5. **Works as a single word.** One common, instantly readable word, 11 characters — no context, no hyphen, no pun that needs a footnote.
 
-Candidates considered and rejected: ghosting (the obvious dating-slang pick, thin joke), catfishing (full bars, delivers nothing — looser mapping), situationship (slow to land), peekaboo (covers dropping out, not the false-connected state), needy (could describe any appliance), and the clichés slow / buffering / laggy / dead (true but score 1 on freshness and 1–2 on funny). The scoring table in `main.ts` records every candidate against all five criteria; the program picks the lexicographic winner, exactly as the judge brief instructs.
+Candidates considered and rejected: ghosting (the obvious dating-slang pick, thin joke), catfishing (full bars, delivers nothing — looser mapping), breadcrumbing (names the tease, not the lie, and reads slower at 13 characters), situationship (slow to land), peekaboo (covers dropping out, not the false-connected state), needy (could describe any appliance), and the clichés slow / buffering / laggy / dead (true but score 1 on freshness and 1–2 on funny). The scoring table in `main.ts` records every candidate against all five criteria; the program picks the lexicographic winner, exactly as the judge brief instructs.
 
 ## How it works
 
